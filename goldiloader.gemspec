@@ -39,6 +39,8 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'cgi'
   spec.add_development_dependency 'combustion', '~> 1.5'
   spec.add_development_dependency 'coveralls_reborn', '>= 0.18.0'
+  # json 3.x raises on the quirks_mode option that ActiveSupport 7.2-8.1 passes to JSON.generate
+  spec.add_development_dependency 'json', '< 3'
   spec.add_development_dependency 'rails', '>= 7.2', '< 8.3'
   spec.add_development_dependency 'rake'
   spec.add_development_dependency 'rspec', '~> 3'
